@@ -22,4 +22,4 @@
 13. only लृट् should be used for future
 14. if you see digits then simple use words to represent numbers only within text
 15. benefit of the action is irrelevant
-16. Don’t use ca to separate adjectives or participles referring to the same person
+16. Don’t use ca to separate adjectives or participles referring to the same noun
