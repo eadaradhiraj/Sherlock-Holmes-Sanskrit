@@ -1,5 +1,5 @@
 1. Provide a unified numbered list of grammar errors and typos.
-2. Follow the full Pāṇinian tradition (Aṣṭādhyāyī, vārttikas, Mahābhāṣya, Kāśikā, Siddhānta Kaumudī, yogavibhāga/prayogavaśāt). Flag only definite errors that have no recognized Pāṇinian or commentarial defense. Completely ignore defensible usages, attested classical samāsas, optional rules, and borderline strict-sūtra quibbles. If no definite error remains, simply say "None" instead of lowering the bar.
+2. Follow the full Pāṇinian tradition (Aṣṭādhyāyī, vārttikas, Mahābhāṣya, Kāśikā, Siddhānta Kaumudī, yogavibhāga/prayogavaśāt). Flag only definite errors that have no recognized Pāṇinian or commentarial defense. Completely ignore defensible usages, optional rules, and borderline strict-sūtra quibbles. If no definite error remains, simply say "None" instead of lowering the bar.
 
 3. Ignore unapplied sandhi (including visarga sandhi and mo'anusvarah).
 4. Inside samāsas, enforce mandatory sandhi (overriding Rule 3) while keeping hyphens for readability—placed right after the resulting sandhi form (e.g., तद्-अन्तिकम्, विहारा-भिमुखम्, अत्य्-उत्कृष्टा). Flag both unapplied and wrongly applied sandhi within samāsas, except at boundaries involving foreign words or foreign proper nouns (e.g., फ्राङ्क्-मुद्राः, क्रेडिट्-लियोने-), where sandhi should be left unapplied to preserve their spelling.
